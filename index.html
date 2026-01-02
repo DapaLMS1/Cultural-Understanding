@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <style>
+        :root {
+            --brand-purple: #532A8C;
+            --brand-light-purple: #9D8ABB;
+            --brand-green: #7ABF49;
+            --brand-light-green: #96BF78;
+            --brand-grey: #F2F2F2;
+            --brand-lavender: #C3ACE8;
+            --text-dark: #333333;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--brand-grey);
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding-bottom: 20px;
+        }
+
+        header {
+            background-color: var(--brand-purple);
+            color: var(--white);
+            padding: 30px 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        .intro-box {
+            background-color: var(--white);
+            padding: 0 20px 20px 20px;
+            border-bottom: 4px solid var(--brand-green);
+            margin-bottom: 20px;
+        }
+
+        .intro-box p {
+            font-size: 1.05rem;
+            color: var(--text-dark);
+        }
+
+        /* Accordion Styles */
+        .accordion-wrapper {
+            padding: 0 20px;
+        }
+
+        .accordion-item {
+            margin-bottom: 10px;
+            border: 1px solid var(--brand-light-purple);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .accordion-header {
+            background-color: var(--brand-grey);
+            color: var(--brand-purple);
+            cursor: pointer;
+            padding: 15px 20px;
+            width: 100%;
+            text-align: left;
+            border: none;
+            outline: none;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .accordion-header:hover {
+            background-color: var(--brand-lavender);
+        }
+
+        .accordion-header.active {
+            background-color: var(--brand-purple);
+            color: var(--white);
+        }
+
+        /* Icon */
+        .accordion-header::after {
+            content: '\002B'; /* Plus */
+            font-size: 1.5rem;
+            font-weight: bold;
+            float: right;
+            margin-left: 5px;
+        }
+
+        .accordion-header.active::after {
+            content: "\2212"; /* Minus */
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background-color: var(--white);
+        }
+
+        .content-inner {
+            padding: 20px;
+            border-top: 3px solid var(--brand-green);
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: var(--brand-purple);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.5rem; }
+            .accordion-header { font-size: 1rem; padding: 15px; }
+        }
+    </style>
+
+
+
+<div class="container">
+    
+        <h1>Cultural Safety & Diversity</h1>
+    </header>
+
+    <div class="intro-box">
+        <p>
+        A "culturally safe" environment is one where no one is assaulted, challenged, or denied their identity. It requires the dental team to recognise a wide range of diversity dimensions—including race, gender, sexual orientation, class, ability, nationality, age, and religion—and adhere to legal frameworks like Anti-Discrimination laws to ensure equity.</p>
+    </div>
+
+    <div class="accordion-wrapper">
+        
+        <!-- Accordion 1 -->
+        <div class="accordion-item">
+            <button class="accordion-header">Aboriginal and Torres Strait Islander Peoples</button>
+            <div class="accordion-content">
+                <div class="content-inner">
+                    <ul>
+                        <li><strong>Welcoming Environment:</strong> Ensure that patients are welcomed just like any other patient and are made to feel comfortable and safe from the moment they walk into the practice.</li>
+                        <li><strong>Communication Style:</strong> Be aware that for some patients, direct eye contact may be considered rude or threatening. If a patient looks down, mirror their behaviour rather than forcing eye contact.</li>
+                        <li><strong>Family Dynamics:</strong> Recognise that decision-making may involve extended family or Elders, not just the individual patient. Allow space and time for these consultations.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accordion 2 -->
+        <div class="accordion-item">
+            <button class="accordion-header">LGBTQIA+ Inclusion</button>
+            <div class="accordion-content">
+                <div class="content-inner">
+                    <ul>
+                        <li><strong>Pronouns and Forms:</strong> Ensure new patient forms have options beyond just "Male" and "Female" and include a space for "Preferred Name" and "Pronouns".</li>
+                        <li><strong>Language:</strong> Avoid assumptions about partners. Instead of asking "Does your husband/wife know you are here?", use inclusive language like "Does your partner or support person know?".</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accordion 3 -->
+        <div class="accordion-item">
+            <button class="accordion-header">Physical Safety & Access</button>
+            <div class="accordion-content">
+                <div class="content-inner">
+                    <ul>
+                        <li><strong>Disability:</strong> Ensure the waiting room is accessible for wheelchairs or walkers. Use clear, simple signage (with pictures) to assist those with cognitive impairments or low literacy.</li>
+                        <li><strong>Equity:</strong> Remember that treating everyone "the same" isn't always fair. You may need to book a longer appointment for a patient with a disability or anxiety to ensure they receive the same quality of care as everyone else.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accordion 4 -->
+        <div class="accordion-item">
+            <button class="accordion-header">Modesty and Respect</button>
+            <div class="accordion-content">
+                <div class="content-inner">
+                    <ul>
+                        <li><strong>Cultural/Religious Needs:</strong> Some cultures have strict rules about modesty or interactions between genders. A patient may prefer a clinician of the same gender.</li>
+                        <li><strong>Action:</strong> Always ask permission before entering personal space: <em>"Is it okay if I place this bib behind your neck?"</em>.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accordion 5 -->
+        <div class="accordion-item">
+            <button class="accordion-header">Use of Interpreters</button>
+            <div class="accordion-content">
+                <div class="content-inner">
+                    <ul>
+                        <li><strong>Informed Consent:</strong> If a patient cannot give informed consent due to language barriers, do not rely on family members as they may filter or misunderstand medical terms.</li>
+                        <li><strong>Resource:</strong> Use the <strong>TIS (Translating and Interpreting Service)</strong> by calling <strong>131 450</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    var acc = document.getElementsByClassName("accordion-header");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        });
+    }
+</script>
+
+
+</html>
